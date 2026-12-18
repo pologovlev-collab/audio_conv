@@ -1,0 +1,3 @@
+C:/Users/lev/Desktop/study/3_sem/programing/lab_3/build/CMakeFiles/lab3.dir
+C:/Users/lev/Desktop/study/3_sem/programing/lab_3/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/lev/Desktop/study/3_sem/programing/lab_3/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,10 @@
+^C:\USERS\LEV\DESKTOP\STUDY\3_SEM\PROGRAMING\LAB_3\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lev/Desktop/study/3_sem/programing/lab_3 -BC:/Users/lev/Desktop/study/3_sem/programing/lab_3/build --check-stamp-file C:/Users/lev/Desktop/study/3_sem/programing/lab_3/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
